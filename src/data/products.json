@@ -1,0 +1,142 @@
+[
+    {
+        "name": "Iron Sword",
+        "base_price": 100,
+        "volatility": 0.05,
+        "rarity": "common",
+        "description": "A sturdy blade favored by soldiers and mercenaries alike. Reliable, if unremarkable."
+    },
+    {
+        "name": "Healing Potion",
+        "base_price": 60,
+        "volatility": 0.04,
+        "rarity": "common",
+        "description": "A simple red potion that mends wounds and restores vitality. Always in demand among adventurers."
+    },
+    {
+        "name": "Elven Bow",
+        "base_price": 200,
+        "volatility": 0.12,
+        "rarity": "uncommon",
+        "description": "Crafted by elven artisans using enchanted wood, this bow offers unmatched precision and grace."
+    },
+    {
+        "name": "Dragon Scale",
+        "base_price": 300,
+        "volatility": 0.18,
+        "rarity": "rare",
+        "description": "A shimmering scale from a true dragon. Incredibly durable and sought after by armorers and collectors."
+    },
+    {
+        "name": "Mana Crystal",
+        "base_price": 120,
+        "volatility": 0.08,
+        "rarity": "uncommon",
+        "description": "A radiant crystal infused with pure magical energy. Used by mages to recharge wands and power spells."
+    },
+    {
+        "name": "Phoenix Feather",
+        "base_price": 400,
+        "volatility": 0.25,
+        "rarity": "legendary",
+        "description": "Said to contain the essence of rebirth itself. Rare, fiery, and treasured by alchemists and priests."
+    },
+    {
+        "name": "Steel Shield",
+        "base_price": 150,
+        "volatility": 0.06,
+        "rarity": "common",
+        "description": "A polished steel shield favored by knights. Dependable defense against both blade and arrow."
+    },
+    {
+        "name": "Shadow Cloak",
+        "base_price": 250,
+        "volatility": 0.15,
+        "rarity": "rare",
+        "description": "A cloak woven from enchanted spider silk that bends light around its wearer. A thief’s prized possession."
+    },
+    {
+        "name": "Wizard’s Tome",
+        "base_price": 180,
+        "volatility": 0.1,
+        "rarity": "uncommon",
+        "description": "An ancient spellbook filled with arcane runes and forgotten incantations. Handle with care."
+    },
+    {
+        "name": "Vial of Essence",
+        "base_price": 220,
+        "volatility": 0.12,
+        "rarity": "rare",
+        "description": "A swirling vial of condensed magical life force. Highly unstable but invaluable to alchemists."
+    },
+    {
+        "name": "Silk Robe",
+        "base_price": 140,
+        "volatility": 0.07,
+        "rarity": "common",
+        "description": "A robe of fine silk imported from distant lands. Worn by nobles, merchants, and smugglers alike."
+    },
+    {
+        "name": "Holy Relic",
+        "base_price": 260,
+        "volatility": 0.14,
+        "rarity": "rare",
+        "description": "A sacred artifact once touched by a saint. Said to bring good fortune—or divine wrath."
+    },
+    {
+        "name": "Mithril Ingot",
+        "base_price": 320,
+        "volatility": 0.16,
+        "rarity": "rare",
+        "description": "A bar of luminous silver metal lighter than air and harder than steel. The dream of every blacksmith."
+    },
+    {
+        "name": "Warhorse",
+        "base_price": 280,
+        "volatility": 0.1,
+        "rarity": "uncommon",
+        "description": "A powerful steed trained for battle. Loyal, fierce, and worth its weight in gold."
+    },
+    {
+        "name": "Timber",
+        "base_price": 90,
+        "volatility": 0.05,
+        "rarity": "common",
+        "description": "Rough-cut lumber harvested from enchanted forests. Used for ships, houses, and siege engines."
+    },
+    {
+        "name": "Runed Amulet",
+        "base_price": 240,
+        "volatility": 0.13,
+        "rarity": "rare",
+        "description": "An amulet inscribed with protective runes that glow faintly when danger approaches."
+    },
+    {
+        "name": "Obsidian Dagger",
+        "base_price": 170,
+        "volatility": 0.1,
+        "rarity": "uncommon",
+        "description": "A dagger carved from volcanic glass. Razor-sharp and favored by assassins."
+    },
+    {
+        "name": "Enchanted Ring",
+        "base_price": 300,
+        "volatility": 0.18,
+        "rarity": "epic",
+        "description": "A ring imbued with potent enchantments. Its effects vary, but all command respect—and a high price."
+    },
+    {
+        "name": "Golden Chalice",
+        "base_price": 350,
+        "volatility": 0.2,
+        "rarity": "epic",
+        "description": "A jeweled cup once used by royalty. Collectors and priests bid fiercely for these relics."
+    },
+    {
+        "name": "Crystal Lens",
+        "base_price": 200,
+        "volatility": 0.09,
+        "rarity": "uncommon",
+        "description": "A precisely cut magical lens that reveals hidden truths or magnifies distant scenes."
+    }
+]

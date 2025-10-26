@@ -1,0 +1,212 @@
+[
+    {
+        "name": "War of the Northern Clans",
+        "flavor_text": "The northern clans clash once more, and smiths can barely keep up with sword orders.",
+        "affected_products": ["Iron Sword"],
+        "price_modifier": 1.6,
+        "added_stock": 30
+    },
+    {
+        "name": "Iron Shortage",
+        "flavor_text": "A mine collapse cuts off iron supply. Swords become scarce and trade slows.",
+        "affected_products": ["Iron Sword"],
+        "price_modifier": 0.5,
+        "added_stock": 0
+    },
+    {
+        "name": "Healer’s Festival",
+        "flavor_text": "The grand Healer’s Festival draws alchemists from afar, spiking potion demand.",
+        "affected_products": ["Healing Potion"],
+        "price_modifier": 1.4,
+        "added_stock": 25
+    },
+    {
+        "name": "Potion Contamination Scare",
+        "flavor_text": "Rumors of tainted batches drive the public away from buying potions.",
+        "affected_products": ["Healing Potion"],
+        "price_modifier": 0.6,
+        "added_stock": 0
+    },
+    {
+        "name": "Elven Hunt Season",
+        "flavor_text": "The elven lords declare an open hunt. Demand for fine bows surges overnight.",
+        "affected_products": ["Elven Bow"],
+        "price_modifier": 1.7,
+        "added_stock": 20
+    },
+    {
+        "name": "Arrow Embargo",
+        "flavor_text": "A trade dispute halts the export of arrows, lowering bow sales dramatically.",
+        "affected_products": ["Elven Bow"],
+        "price_modifier": 0.4,
+        "added_stock": 0
+    },
+    {
+        "name": "Dragon Hunt Announced",
+        "flavor_text": "A royal decree offers gold for Dragon Scales. Traders rush to collect them.",
+        "affected_products": ["Dragon Scale"],
+        "price_modifier": 1.9,
+        "added_stock": 15
+    },
+    {
+        "name": "Hoard Hidden",
+        "flavor_text": "The last known dragon retreats to the mountains, scales vanish from markets.",
+        "affected_products": ["Dragon Scale"],
+        "price_modifier": 0.3,
+        "added_stock": 0
+    },
+    {
+        "name": "Mana Surge",
+        "flavor_text": "A surge in magical energy sparks demand for crystals among scholars and mages.",
+        "affected_products": ["Mana Crystal"],
+        "price_modifier": 1.5,
+        "added_stock": 25
+    },
+    {
+        "name": "Magic Famine",
+        "flavor_text": "Ley lines weaken, reducing the value of Mana Crystals across the realm.",
+        "affected_products": ["Mana Crystal"],
+        "price_modifier": 0.4,
+        "added_stock": 0
+    },
+    {
+        "name": "Phoenix Migration",
+        "flavor_text": "A flock of phoenixes molt near the capital, flooding markets with rare feathers.",
+        "affected_products": ["Phoenix Feather"],
+        "price_modifier": 1.2,
+        "added_stock": 30
+    },
+    {
+        "name": "Ashstorm Drought",
+        "flavor_text": "No phoenix has been sighted in months. Prices for feathers plummet.",
+        "affected_products": ["Phoenix Feather"],
+        "price_modifier": 0.2,
+        "added_stock": 0
+    },
+    {
+        "name": "Knight’s Tourney",
+        "flavor_text": "Every noble sponsors a knight — shields and armor fly off the shelves.",
+        "affected_products": ["Steel Shield"],
+        "price_modifier": 1.3,
+        "added_stock": 20
+    },
+    {
+        "name": "Peaceful Season",
+        "flavor_text": "No wars, no duels. Shields gather dust in the corner of every shop.",
+        "affected_products": ["Steel Shield"],
+        "price_modifier": 0.7,
+        "added_stock": 0
+    },
+    {
+        "name": "Guild of Shadows Expands",
+        "flavor_text": "The Thieves’ Guild recruits hundreds of new operatives. Shadow Cloaks become essential gear.",
+        "affected_products": ["Shadow Cloak"],
+        "price_modifier": 1.8,
+        "added_stock": 10
+    },
+    {
+        "name": "Royal Inquisition",
+        "flavor_text": "The King’s agents purge smugglers and seize cloaks from the black market.",
+        "affected_products": ["Shadow Cloak"],
+        "price_modifier": 0.5,
+        "added_stock": 0
+    },
+    {
+        "name": "Arcane Discovery",
+        "flavor_text": "New spells discovered! Wizards pay handsomely for rare tomes and scrolls.",
+        "affected_products": ["Wizard’s Tome"],
+        "price_modifier": 1.6,
+        "added_stock": 15
+    },
+    {
+        "name": "Scribe Strike",
+        "flavor_text": "Bookbinders refuse to work until paid fairly, limiting tome production and trade.",
+        "affected_products": ["Wizard’s Tome"],
+        "price_modifier": 0.4,
+        "added_stock": 0
+    },
+    {
+        "name": "Alchemist Breakthrough",
+        "flavor_text": "A new elixir recipe requires rare Vials of Essence — demand soars overnight.",
+        "affected_products": ["Vial of Essence"],
+        "price_modifier": 1.9,
+        "added_stock": 20
+    },
+    {
+        "name": "Spill Catastrophe",
+        "flavor_text": "An apprentice’s mistake destroys most stored essence. Trade halts while supplies rebuild.",
+        "affected_products": ["Vial of Essence"],
+        "price_modifier": 0.3,
+        "added_stock": 0
+    },
+    {
+        "name": "Trade Festival",
+        "flavor_text": "Merchants from every region flood the bazaar, bidding up prices of exotic wares.",
+        "affected_products": ["Silk Robe"],
+        "price_modifier": 1.2,
+        "added_stock": 25
+    },
+    {
+        "name": "Dull Market",
+        "flavor_text": "A tax hike on luxury imports chills the market for fine silk and cloth.",
+        "affected_products": ["Silk Robe"],
+        "price_modifier": 0.6,
+        "added_stock": 0
+    },
+    {
+        "name": "Holy Pilgrimage",
+        "flavor_text": "Clerics and monks prepare for the grand pilgrimage, buying every Holy Relic in sight.",
+        "affected_products": ["Holy Relic"],
+        "price_modifier": 1.4,
+        "added_stock": 15
+    },
+    {
+        "name": "Temple Corruption Scandal",
+        "flavor_text": "A heresy trial discredits the clergy, crushing relic trade across the kingdom.",
+        "affected_products": ["Holy Relic"],
+        "price_modifier": 0.5,
+        "added_stock": 0
+    },
+    {
+        "name": "Festival of the Forge",
+        "flavor_text": "Blacksmiths showcase new weapons, increasing demand for Mithril Ingots.",
+        "affected_products": ["Mithril Ingot"],
+        "price_modifier": 1.7,
+        "added_stock": 30
+    },
+    {
+        "name": "Mine Flood",
+        "flavor_text": "A cave-in floods the Mithril mines, halving supply overnight.",
+        "affected_products": ["Mithril Ingot"],
+        "price_modifier": 0.4,
+        "added_stock": 0
+    },
+    {
+        "name": "Grand Tournament",
+        "flavor_text": "Warhorses are in high demand as knights prepare for the jousting competition.",
+        "affected_products": ["Warhorse"],
+        "price_modifier": 1.5,
+        "added_stock": 20
+    },
+    {
+        "name": "Horse Sickness",
+        "flavor_text": "A mysterious illness spreads among stables, driving down trade in warhorses.",
+        "affected_products": ["Warhorse"],
+        "price_modifier": 0.3,
+        "added_stock": 0
+    },
+    {
+        "name": "Sailor’s Call",
+        "flavor_text": "The royal navy commissions new ships, driving up demand for fine Timber.",
+        "affected_products": ["Timber"],
+        "price_modifier": 1.3,
+        "added_stock": 25
+    },
+    {
+        "name": "Timber Rot",
+        "flavor_text": "A blight infects lumber stocks, spoiling wood across the docks.",
+        "affected_products": ["Timber"],
+        "price_modifier": 0.6,
+        "added_stock": 0
+    }
+]
